@@ -1,0 +1,5 @@
+{
+  "name": "Autonomous Coding Agent",
+  "description": "An AI-powered coding assistant that takes your requests, creates a development plan, and writes the code for you. Built with React and the Gemini API.",
+  "requestFramePermissions": []
+}
